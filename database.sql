@@ -31,3 +31,5 @@ CREATE TABLE IF NOT EXISTS movimentacoes (
 -- Usuário inicial: admin / admin123 (troque a senha antes de usar de verdade)
 INSERT IGNORE INTO usuarios (usuario, senha)
 VALUES ('admin', '$2y$10$ZN7nXgSxTE9NV70vVjHi0efki3bbRold.qiJe5skEC8IpVHJCIi0m');
+
+SELECT * FROM estoque.produtos
