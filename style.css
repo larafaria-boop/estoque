@@ -1,3 +1,148 @@
+:root {
+    --verde-escuro: #344B40;
+    --verde: #789382;
+    --verde-claro: #E9EEE8;
+    --branco: #FFFFFF;
+    --texto: #465f50;
+    --cinza: #777F79;
+    --vermelho: #BD5B58;
+}
+
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
 body {
-    background-color: rgb(247, 240, 255);
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: #F8F7F2;
+    color: #465f50;
+    padding: 20px;
+}
+
+/* MENU */
+
+nav {
+    background-color: #344B40;
+    padding: 18px;
+    margin-bottom: 30px;
+    border-radius: 6px;
+}
+
+nav a {
+    color: #FFFFFF;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #DDE8DE;
+}
+
+/* TÍTULOS */
+
+h1, h2 {
+    color: #344B40;
+    margin-bottom: 20px;
+}
+
+/* TABELAS */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: #FFFFFF;
+    margin-top: 20px;
+}
+
+th {
+    background-color: #789382;
+    color: #FFFFFF;
+    padding: 12px;
+    text-align: left;
+}
+
+td {
+    padding: 12px;
+    border-bottom: 1px solid #E2E7E1;
+}
+
+tr:hover {
+    background-color: #F1F4EF;
+}
+
+/* ESTOQUE BAIXO */
+
+.baixo {
+    background-color: #F8E8E5;
+    color: #A3423E;
+}
+
+/* AÇÕES */
+
+.acoes a {
+    color: #344B40;
+    text-decoration: none;
+    margin-right: 10px;
+    font-weight: bold;
+}
+
+.acoes a:hover {
+    text-decoration: underline;
+}
+
+/* FORMULÁRIOS */
+
+.formulario {
+    background-color: #FFFFFF;
+    padding: 25px;
+    max-width: 450px;
+    border-radius: 6px;
+    margin-top: 20px;
+}
+
+.formulario label {
+    display: block;
+    margin-top: 15px;
+    margin-bottom: 6px;
+    font-weight: bold;
+}
+
+.formulario input,
+.formulario select {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #C9D2C9;
+    border-radius: 4px;
+    font-size: 15px;
+}
+
+/* BOTÕES */
+
+button {
+    background-color: #789382;
+    color: #FFFFFF;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 18px;
+}
+
+button:hover {
+    background-color: #344B40;
+}
+
+/* BOTÃO DE EXCLUIR */
+
+.perigo {
+    background-color: #BD5B58;
+}
+
+.perigo:hover {
+    background-color: #963F3C;
 }
